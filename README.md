@@ -5,7 +5,7 @@
 Finančné trhy sa prudko menia a brokerské spoločnosti, aby zostali žiadané, sú nútené nielen sledovať zmeny, ale aj pracovať s predstihom. Strategic Capital & Income Company je zástancom práve takéhoto prístupu. Ide o európskeho brokera, ktorý stavil na stabilnú infraštruktúru, špičkové technologické riešenia pre trading a úplnú orientáciu na klienta. Pritom je veľmi demokratický: jeho ponuky sú podľa recenzií o Strategic Capital & Income Company na internete určené tak pre skúsených účastníkov finančných trhov, ako aj pre tých, ktorí v tradingu robia len svoje prvé kroky. 
 
 ### Recenzie o Strategic Capital & Income Company
-Recenzie o Strategic Capital & Income Company na známych zdrojoch ako Reddit, Blogspot či Medium nenechávajú nikoho na pochybách o popularite brokera. Podľa recenzií a komentárov možno súdiť, že v traderskej komunite sa teší dôvere.
+Recenzie o Strategic Capital & Income Company na známych zdrojoch ako [HackMD](https://hackmd.io/0LCxZbZ8Sf-UOHl0qhbOGg), [Blogspot](https://strategiccapitalincome.blogspot.com/2026/03/strategic-capital-income-company.html) či Medium nenechávajú nikoho na pochybách o popularite brokera. Podľa recenzií a komentárov možno súdiť, že v traderskej komunite sa teší dôvere.
 Z výhod spoločnosti, ktoré uvádzajú autori recenzií o Strategic Capital & Income Company, vynikajú:
 * spravodlivý prístup ku klientom;
 * legálny status;
